@@ -6,7 +6,7 @@ A collection of projects built during the **Datheon Full Stack Web Development I
 
 | Task | Project | Tech Stack | Folder | Live Demo |
 | :--- | :--- | :--- | :--- | :--- |
-| **Task 1** | Developer Portfolio | HTML5, CSS3, JavaScript (ES6+) | [`task-1-portfolio`](./task-1-portfolio) | *Add live URL after deploy* |
+| **Task 1** | Developer Portfolio | HTML5, CSS3, JavaScript (ES6+) | [`task-1-portfolio`](./task-1-portfolio) | https://datheonfullstackwebdevelopment-task.vercel.app |
 | **Task 3** | Live Weather Telemetry Dashboard | JavaScript, REST API, CSS | `task-3-weather` *(upcoming)* | *Pending* |
 | **Task 4** | E-Commerce Storefront | JavaScript, REST API, CSS Grid | `task-4-storefront` *(upcoming)* | *Pending* |
 
