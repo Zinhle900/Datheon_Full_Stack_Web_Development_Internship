@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Telemetry Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-default">
+  <main class="app-shell">
+    <header class="app-header">
+      <h1>Weather Telemetry</h1>
+      <p>Real-time city telemetry and 5-day forecast</p>
+    </header>
+
+    <form id="searchForm" class="search-bar" novalidate>
+      <label for="cityInput" class="sr-only">City name</label>
+      <input
+        id="cityInput"
+        type="text"
+        placeholder="Search a global city (e.g., eMalahleni, Tokyo, London)..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="searchBtn">Search</button>
+    </form>
+
+    <div id="spinner" class="spinner hidden" role="status" aria-live="polite">
+      <div class="loader"></div>
+      <span>Fetching telemetry...</span>
+    </div>
+
+    <p id="statusMessage" class="status-message hidden" role="alert"></p>
+
+    <section id="currentWeather" class="current-card hidden" aria-live="polite">
+      <div class="current-top">
+        <div>
+          <h2 id="cityName">--</h2>
+          <p id="conditionText">--</p>
+        </div>
+        <div class="temp-group">
+          <span id="conditionIcon" class="condition-icon" aria-hidden="true">🌤️</span>
+          <span id="currentTemp">--°C</span>
+        </div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <span class="metric-label">Humidity</span>
+          <strong id="humidityVal">--%</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Wind Speed</span>
+          <strong id="windVal">-- km/h</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Pressure</span>
+          <strong id="pressureVal">-- hPa</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="forecastSection" class="forecast-section hidden">
+      <h3>5-Day Forecast</h3>
+      <div id="forecastGrid" class="forecast-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
