@@ -10,7 +10,7 @@
   <!-- Header & Navigation -->
   <header class="navbar">
     <a href="#hero" class="logo">Zinhle<span>.dev</span></a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -18,22 +18,21 @@
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-actions">
-      <button id="themeToggle" aria-label="Toggle Dark/Light Theme">☀️</button>
-      <button id="menuToggle" class="hamburger" aria-label="Toggle Menu">☰</button>
+      <button id="themeToggle" type="button" aria-label="Toggle Dark/Light Theme">☀️</button>
+      <button id="menuToggle" type="button" class="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </header>
 
   <!-- Hero Section -->
   <section id="hero" class="hero">
     <div class="container">
-      <p class="badge">eMalahleni, Mpumalanga • Computer Science (TUT)</p>
+      <p class="badge">South Africa, Mpumalanga • Computer Science (TUT)</p>
       <h1>Zinhle Valentia Manana</h1>
       <p class="subtitle">
         Entry-Level Full-Stack Developer building responsive web and mobile applications with React, Node.js, Java, Python, and SQL.
       </p>
       <div class="hero-buttons">
         <a href="#projects" class="btn primary">View Projects</a>
-        <a href="assets/Zinhle-Manana.pdf" download class="btn secondary">Download CV</a>
       </div>
     </div>
   </section>
@@ -46,7 +45,7 @@
         Technically driven Software Developer completing a Diploma in Computer Science at Tshwane University of Technology (2022–2026) with hands-on full-stack experience across team and personal builds. Experienced in translating functional requirements into clean, responsive interfaces, collaborating with Git/GitHub workflows, debugging production UI issues, and deploying cloud-backed solutions.
       </p>
       <div class="skills-grid" style="margin-top: 2rem;">
-        <div class="skill-card">Diploma in Computer Science — TUT (2022–2026)</div>
+        <div class="skill-card">Diploma in Computer Science — TUT </div>
         <div class="skill-card">freeCodeCamp — Full Stack, JS, Python & Relational DB</div>
         <div class="skill-card">AWS Educate — Cloud Computing & Storage/Security</div>
         <div class="skill-card">Alison — IT Management: Software & Databases</div>
@@ -82,11 +81,10 @@
           <div class="tags">
             <span>React</span><span>React Native</span><span>Node.js + Express</span><span>MySQL</span><span>AWS</span>
           </div>
-          <button class="btn small open-modal"
+          <button type="button" class="btn small open-modal"
             data-title="Library Log (Team WIL — ICEP)"
             data-desc="Built responsive React interfaces and components for a team-based web and mobile application tracking student assistant leave and absences, collaborating in a 12-person team using Git branching, merging, and pull requests."
-            data-live="#"
-            data-repo="#">
+            data-highlights="Role: Front-End & WIL Software Developer | Agile collaboration with Scrum Masters & stakeholders | Test case execution & UI bug fixes">
             Project Details
           </button>
         </article>
@@ -97,11 +95,10 @@
           <div class="tags">
             <span>React.js</span><span>Vite</span><span>JavaScript</span><span>GitHub</span>
           </div>
-          <button class="btn small open-modal"
+          <button type="button" class="btn small open-modal"
             data-title="FindIt (Personal Project)"
             data-desc="Lost-and-found web platform built with React.js, Vite, and JavaScript to report, search, and recover lost items."
-            data-live="#"
-            data-repo="#">
+            data-highlights="Role: Developer | Component-driven UI | Item search, filtering, and status tracking">
             Project Details
           </button>
         </article>
@@ -112,11 +109,10 @@
           <div class="tags">
             <span>Java JEE</span><span>Servlets & JSP</span><span>EJB</span><span>GlassFish</span>
           </div>
-          <button class="btn small open-modal"
+          <button type="button" class="btn small open-modal"
             data-title="Court Case Management System (Group Project)"
             data-desc="Built with Java JEE (Servlets, JSP, EJB), NetBeans, and GlassFish to register, track, and update court case records."
-            data-live="#"
-            data-repo="#">
+            data-highlights="Role: Group Developer | Multi-tier Java EE architecture | Structured case record registration and status updates">
             Project Details
           </button>
         </article>
@@ -127,11 +123,10 @@
           <div class="tags">
             <span>Full-Stack Web</span><span>Profile Screening</span><span>Certifications</span>
           </div>
-          <button class="btn small open-modal"
+          <button type="button" class="btn small open-modal"
             data-title="SkillConnect (Personal Project)"
             data-desc="Web-based learner profile screening system designed to help HR review candidates across skills, programming languages, projects, and certifications."
-            data-live="#"
-            data-repo="#">
+            data-highlights="Role: Developer | Candidate skill & credential filtering | Clean summary views for hiring reviews">
             Project Details
           </button>
         </article>
@@ -165,22 +160,20 @@
       <p>eMalahleni, Witbank, Mpumalanga • 069 456 8749 • Open to entry-level software development and application support roles.</p>
       <div class="contact-links">
         <a href="mailto:Zinhle.valentiamanana@gmail.com" class="btn primary">Email Me</a>
-        <a href="#" target="_blank" rel="noreferrer" class="btn secondary">GitHub</a>
+        <a href="https://github.com/Zinhle900" target="_blank" rel="noreferrer" class="btn secondary">GitHub</a>
         <a href="#" target="_blank" rel="noreferrer" class="btn secondary">LinkedIn</a>
       </div>
     </div>
   </section>
 
   <!-- Project Modal Popup -->
-  <div id="projectModal" class="modal" aria-hidden="true">
+  <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-content">
-      <button id="closeModal" class="close-btn" aria-label="Close Modal">×</button>
+      <button id="closeModal" type="button" class="close-btn" aria-label="Close Modal">×</button>
       <h3 id="modalTitle">Project Title</h3>
       <p id="modalDesc">Project description goes here.</p>
-      <div class="modal-links">
-        <a id="modalLive" href="#" target="_blank" rel="noreferrer" class="btn primary">Live Demo</a>
-        <a id="modalRepo" href="#" target="_blank" rel="noreferrer" class="btn secondary">GitHub Code</a>
-      </div>
+      <div id="modalTags" class="tags modal-tags"></div>
+      <p id="modalHighlights" class="modal-highlights"></p>
     </div>
   </div>
 
